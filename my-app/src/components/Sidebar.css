@@ -1,0 +1,17 @@
+.navbar {
+  background-color: #f0f0f0; /* MUI Blue */
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: rgb(229, 236, 238);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}

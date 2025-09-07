@@ -1,0 +1,91 @@
+/* Base reset and font */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f0f0;
+  color: #1891b6;
+}
+
+/* Layout structure */
+nav {
+  width: 200px;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1891b6;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+nav a:hover {
+  color: #90ee90;
+}
+
+/* Main content area */
+main {
+  margin-left: 220px;
+  padding: 40px;
+}
+
+/* Upload section */
+.upload-section {
+  background-color: #1891b6;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 8px rgba(16, 165, 224, 0.1);
+  max-width: 600px;
+}
+
+.upload-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.upload-group {
+  margin-bottom: 20px;
+}
+
+.upload-group label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.upload-group input[type="file"] {
+  padding: 6px;
+  border-radius: 6px;
+  background-color: #444;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+.upload-group input[type="file"]::file-selector-button {
+  background-color: #f0f0f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.upload-group input[type="file"]::file-selector-button:hover {
+  background-color: #f0f0f0;
+}
